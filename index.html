@@ -3,163 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cheryl Johnson Fine Art | Anytime Series 2027</title>
-  <meta name="description" content="Official studio website of contemporary American Abstract Expressionist artist Cheryl Johnson. Explore the Anytime Series and studio works." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "name": "Cheryl Johnson",
-      "url": "https://cheryljohnson.art",
-      "email": "cheri@cheryljohnsonartist.com",
-      "jobTitle": "Contemporary American Abstract Expressionist Artist",
-      "homeLocation": {
-        "@type": "Place",
-        "name": "Charlotte, North Carolina, USA"
-      }
-    },
-    {
-      "@type": "VisualArtwork",
-      "name": "Anytime",
-      "creator": {
-        "@type": "Person",
-        "name": "Cheryl Johnson"
-      },
-      "artMedium": "Mixed Media",
-      "image": "https://cheryljohnson.art/assets/anytime/01-anytime.jpg",
-      "url": "https://cheryljohnson.art/#anytime-rail"
-    }
-  ]
-}</script>
+  <title>Cheryl Johnson Fine Art | Anytime Series</title>
   <style>
-    :root { --white:#FFFFFF; --ink:#111111; --muted:#5A5A5A; --dark:#151417; --vermilion:#ED3A23; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--white); color:var(--ink); font-family:'Inter',sans-serif; -webkit-font-smoothing:antialiased; }
-    header { background:var(--white); padding:26px 5vw; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #EFEFEF; position:sticky; top:0; z-index:40; }
-    .brand-logo img { height:42px; width:auto; display:block; border:none; }
-    nav a { color:var(--ink); text-decoration:none; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; margin-left:28px; }
-    nav a:hover { color:var(--vermilion); }
-    /* Marian Goodman 2-image right-scrolling dark banner */
-    .mg-banner { background:var(--dark); color:#F5F5F5; padding:44px 0 56px 5vw; overflow:hidden; }
-    .mg-track { display:flex; gap:36px; overflow-x:auto; scroll-snap-type:x mandatory; padding-right:5vw; scrollbar-width:thin; }
-    .mg-slide { flex:0 0 78vw; max-width:980px; scroll-snap-align:start; display:grid; grid-template-columns:1fr 1.35fr; gap:36px; align-items:center; }
-    .mg-copy span { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:#BDBDBD; }
-    .mg-copy h1, .mg-copy h2 { font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(32px,4vw,52px); line-height:1.08; margin:14px 0 18px; }
-    .mg-copy p { font-size:14px; line-height:1.65; color:#CCCCCC; max-width:38ch; }
-    .mg-img img { width:100%; max-height:62vh; object-fit:contain; display:block; }
-    /* Nanda Hobbs 3-up horizontal artwork rail */
-    .rail-section { background:var(--white); padding:72px 5vw 96px; }
-    .rail-head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:36px; }
-    .rail-head h2 { font-family:'Cormorant Garamond',serif; font-size:36px; font-weight:400; }
-    .rail-head span { font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--muted); }
-    .rail-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:40px 28px; }
-    .rail-frame { background:#FAFAFA; aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; padding:18px; }
-    .rail-frame img { max-width:100%; max-height:100%; object-fit:contain; display:block; }
-    .rail-meta { padding-top:16px; }
-    .rail-meta h3 { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:500; margin-bottom:4px; }
-    .rail-meta .specs { font-size:13px; color:var(--muted); margin-bottom:6px; }
-    .rail-meta .price { font-size:13px; font-weight:500; margin-bottom:10px; }
-    .inquire-link { font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink); padding-bottom:2px; }
-    .inquire-link:hover { color:var(--vermilion); border-color:var(--vermilion); }
-    footer { border-top:1px solid #EFEFEF; padding:36px 5vw; font-size:12px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
-    /* 3.5s Mailing List Popup */
-    .modal-bg { position:fixed; inset:0; background:rgba(17,17,17,0.58); display:none; align-items:center; justify-content:center; z-index:100; padding:20px; }
-    .modal-bg.open { display:flex; }
-    .modal-box { background:var(--white); max-width:440px; width:100%; padding:40px 36px; position:relative; text-align:left; }
-    .modal-close { position:absolute; top:14px; right:18px; background:none; border:none; font-size:24px; cursor:pointer; color:var(--ink); }
-    .modal-box h3 { font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:400; margin-bottom:10px; }
-    .modal-box p { font-size:13px; color:var(--muted); line-height:1.6; margin-bottom:20px; }
-    .modal-box input { width:100%; padding:12px 14px; border:1px solid #D4D4D4; margin-bottom:12px; font-size:14px; }
-    .modal-box button.submit-btn { width:100%; padding:13px; background:var(--ink); color:var(--white); border:none; text-transform:uppercase; letter-spacing:0.14em; font-size:12px; cursor:pointer; }
-    @media (max-width:900px) {
-      .mg-slide { flex:0 0 88vw; grid-template-columns:1fr; }
-      .rail-grid { grid-template-columns:1fr; }
-    }
+    body { margin:0; background:#FFFFFF; color:#111111; font-family:Georgia,serif; }
+    header { padding:22px 5vw; border-bottom:1px solid #EAEAEA; display:flex; justify-content:space-between; align-items:center; }
+    header a { color:#111111; text-decoration:none; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; }
+    .wrap { max-width:1100px; margin:48px auto; padding:0 5vw; }
+    h1 { font-weight:400; font-size:clamp(30px,4vw,46px); margin-bottom:28px; }
+    .full-work-card { margin:0 0 48px; }
+    .full-work-card img { display:block; width:100%; max-width:920px; height:auto; object-fit:contain; }
+    figcaption { margin-top:12px; font-size:14px; color:#555555; }
   </style>
 </head>
 <body>
   <header>
-    <a class="brand-logo" href="/"><img src="assets/logo.svg" alt="Cheryl Johnson Fine Art" /></a>
-    <nav>
-      <a href="#anytime-rail">Anytime Series</a>
-      <a href="mailto:cheri@cheryljohnsonartist.com">Inquire</a>
-    </nav>
+    <a href="/">Cheryl Johnson Fine Art</a>
+    <a href="mailto:cheri@cheryljohnsonartist.com">Inquire</a>
   </header>
-
-  <section class="mg-banner" aria-label="Featured Studio Works">
-    <div class="mg-track">
-      <div class="mg-slide">
-        <div class="mg-copy">
-          <span>Latest Studio Work</span>
-          <h1>Anytime</h1>
-          <p>Authentic high-resolution studio release from the Anytime Series. Direct studio acquisitions and 15% To-The-Trade advisory available.</p>
-        </div>
-        <div class="mg-img"><img src="assets/anytime/01-anytime.jpg" alt="Anytime by Cheryl Johnson" /></div>
-      </div>
-      <div class="mg-slide">
-        <div class="mg-copy">
-          <span>Existing Series</span>
-          <h2>Anytime</h2>
-          <p>Scroll across the Anytime Series archive below for full dimensions, studio availability, and collector inquiries.</p>
-        </div>
-        <div class="mg-img"><img src="assets/anytime/01-anytime.jpg" alt="Anytime by Cheryl Johnson" /></div>
-      </div>
-    </div>
-  </section>
-
-  <main id="anytime-rail" class="rail-section">
-    <div class="rail-head">
-      <h2>Anytime Series</h2>
-      <span>1 Verified Studio Works</span>
-    </div>
-    <div class="rail-grid">
-      
-        <article class="rail-card">
-          <div class="rail-frame">
-            <img src="assets/anytime/01-anytime.jpg" alt="Anytime by Cheryl Johnson" loading="lazy" />
-          </div>
-          <div class="rail-meta">
-            <h3>Anytime</h3>
-            <p class="specs">Mixed Media &middot; 28x38x0.1 in &middot; Apr 19 2018</p>
-            <p class="price">URGENT_PRICE_FIX_LOW</p>
-            <a class="inquire-link" href="mailto:cheri@cheryljohnsonartist.com?subject=Inquiry:%20Anytime">Inquire / Trade Advisory</a>
-          </div>
-        </article>
-    </div>
+  <main class="wrap">
+    <h1>Anytime Series</h1>
+    <figure class="full-work-card"><img src="assets/anytime/anytime-01.jpg" alt="cheryl_johnson_2027_r051_anytime_28x38x01in_MASTER.jpg by Cheryl Johnson" /><figcaption>cheryl_johnson_2027_r051_anytime_28x38x01in_MASTER.jpg</figcaption></figure>
   </main>
-
-  <footer>
-    <span>&copy; 2027 Cheryl Johnson Fine Art &middot; Charlotte, NC</span>
-    <span>Direct Studio &amp; Trade Advisory: cheri@cheryljohnsonartist.com</span>
-  </footer>
-
-  <div id="mailingModal" class="modal-bg" role="dialog" aria-modal="true" aria-label="Studio Mailing List">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
-      <h3>Studio Preview List</h3>
-      <p>Receive private viewing room invitations and new Anytime Series releases directly from Cheryl Johnson Studio.</p>
-      <form onsubmit="event.preventDefault(); window.location.href='mailto:cheri@cheryljohnsonartist.com?subject=Studio%20Mailing%20List%20Signup&body=Please%20add%20me:%20'+encodeURIComponent(document.getElementById('mlEmail').value); closeModal();">
-        <input id="mlEmail" type="email" required placeholder="Enter your email address" />
-        <button class="submit-btn" type="submit">Join Collector List</button>
-      </form>
-    </div>
-  </div>
-
-  <script>
-    function closeModal() {
-      document.getElementById('mailingModal').classList.remove('open');
-      sessionStorage.setItem('cj_ml_seen', '1');
-    }
-    window.addEventListener('load', function() {
-      if (!sessionStorage.getItem('cj_ml_seen')) {
-        setTimeout(function() {
-          document.getElementById('mailingModal').classList.add('open');
-        }, 3500);
-      }
-    });
-  </script>
 </body>
 </html>
