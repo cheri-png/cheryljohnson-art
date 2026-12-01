@@ -5,284 +5,251 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cheryl Johnson Fine Art</title>
   <meta name="description" content="Direct collector and 15% interior-design trade Viewing Room for Cheryl Johnson (b. 1947)." />
-  <meta name="theme-color" content="#202b4c" />
+  <meta name="theme-color" content="#095229" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --ht-navy: #202b4c;
-      --ht-ink: #111111;
-      --ht-muted: #5d5d5d;
-      --ht-paper: #ffffff;
-      --ht-focus-bg: #fbf4f4;
-      --ht-rule: #d9d5d2;
-      --hero-bg: #1e5d94;
-      --hero-fg: #ffffff;
-      --font-serif: "Cormorant Garamond", Georgia, serif;
-      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --band-bg: #095229;
+      --band-fg: #f4f2ee;
+      --band-muted: rgba(244, 242, 238, 0.82);
+      --band-rule: rgba(244, 242, 238, 0.35);
+      --page-bg: #ffffff;
+      --focus-bg: #fbf4f4;
+      --ink: #111111;
+      --muted: #5d5d5d;
+      --rule: #e3dfdc;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      background: var(--ht-paper);
-      color: var(--ht-ink);
-      font-family: var(--font-sans);
+      background: var(--page-bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
       line-height: 1.55;
+      overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; cursor: pointer; }
 
-    /* Top Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid #ece9e6;
+    /* Colored Top Header + Hero Band Matching Hollis Taggart */
+    .hero-shell {
+      background-color: var(--band-bg);
+      color: var(--band-fg);
+      transition: background-color 0.5s ease, color 0.5s ease;
+      position: relative;
+      margin-bottom: 130px;
     }
-    .header-inner {
+    .header-bar {
       max-width: 1380px;
       margin: 0 auto;
-      padding: 18px 36px;
+      padding: 24px 36px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 24px;
     }
-    .brand-wordmark {
-      font-family: var(--font-sans);
-      font-size: 0.95rem;
+    .brand-mark {
+      font-family: var(--sans);
+      font-size: 0.92rem;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--ht-navy);
+      white-space: nowrap;
     }
-    .top-nav {
+    .nav-row {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 26px;
-      font-size: 0.86rem;
-      color: #2b2b2b;
+      font-size: 0.85rem;
+      color: var(--band-muted);
     }
-    .top-nav a:hover {
-      color: var(--ht-navy);
+    .nav-row a:hover {
+      color: var(--band-fg);
       text-decoration: underline;
-      text-underline-offset: 4px;
+      text-underline-offset: 5px;
+    }
+    .swatch-toggle {
+      background: transparent;
+      border: 1px solid var(--band-rule);
+      color: var(--band-fg);
+      padding: 5px 11px;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 2px;
     }
 
-    /* Full-Bleed Hero Slideshow */
-    .hero-banner {
-      background-color: var(--hero-bg);
-      color: var(--hero-fg);
-      transition: background-color 0.7s cubic-bezier(0.22, 1, 0.36, 1), color 0.7s ease;
-      padding: 52px 36px 36px;
-    }
-    .hero-inner { max-width: 1380px; margin: 0 auto; }
-    .hero-grid {
+    .hero-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 28px 36px 0;
       display: grid;
-      grid-template-columns: minmax(280px, 0.95fr) minmax(300px, 1.2fr);
+      grid-template-columns: minmax(280px, 0.92fr) minmax(320px, 1.18fr);
       gap: 52px;
-      align-items: center;
-      min-height: 460px;
+      align-items: start;
+    }
+    .hero-copy {
+      padding-top: 24px;
+      padding-bottom: 48px;
     }
     .hero-copy h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(2.8rem, 5.2vw, 4.5rem);
+      font-family: var(--serif);
+      font-size: clamp(3rem, 5.4vw, 4.75rem);
       font-weight: 400;
-      line-height: 0.98;
-      margin: 0 0 10px;
+      line-height: 0.96;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
     }
     .hero-subtitle {
-      font-family: var(--font-serif);
-      font-size: clamp(1.35rem, 2.3vw, 1.95rem);
+      font-family: var(--serif);
+      font-size: clamp(1.4rem, 2.4vw, 2.05rem);
       font-style: italic;
-      margin: 0 0 28px;
-      opacity: 0.9;
+      font-weight: 400;
+      margin: 0 0 36px;
+      color: var(--band-muted);
+    }
+    .hero-rule {
+      width: 170px;
+      height: 1px;
+      background: var(--band-rule);
+      margin-bottom: 18px;
     }
     .hero-meta {
       font-size: 0.88rem;
       line-height: 1.65;
-      opacity: 0.92;
-      max-width: 440px;
+      color: var(--band-muted);
+      max-width: 420px;
     }
-    .hero-meta .pan-rule {
-      display: block;
-      width: 160px;
-      height: 1px;
-      background: currentColor;
-      opacity: 0.55;
-      margin: 18px 0;
-      transform-origin: left center;
-      animation: linePanRight 1.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+    .hero-links {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
     }
-    .hero-stage {
-      position: relative;
+    .hero-links a {
+      border-bottom: 1px solid var(--band-rule);
+      padding-bottom: 3px;
+    }
+    .hero-links a:hover {
+      border-bottom-color: var(--band-fg);
+    }
+
+    /* White-Matted Artwork Overlapping Bottom of Colored Hero */
+    .overlap-frame {
       background: #ffffff;
-      padding: 20px;
-      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.24);
-      min-height: 340px;
+      padding: 26px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
+      transform: translateY(110px);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #333333;
     }
-    .hero-stage img {
+    .overlap-frame img {
       display: block;
-      max-height: 480px;
-      width: auto;
-      max-width: 100%;
+      width: 100%;
+      max-height: 540px;
+      height: auto;
       object-fit: contain;
-    }
-    .stage-fallback {
-      text-align: center;
-      padding: 36px 24px;
-      font-size: 0.92rem;
-    }
-    .hero-controls {
-      margin-top: 32px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.2);
-      padding-top: 16px;
-    }
-    .slide-tabs { display: flex; gap: 20px; align-items: center; flex: 1; }
-    .slide-tab {
-      background: transparent;
-      border: 0;
-      color: inherit;
-      padding: 6px 0;
-      font-size: 0.82rem;
-      letter-spacing: 0.08em;
-      opacity: 0.55;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex: 1;
-    }
-    .slide-tab.active { opacity: 1; font-weight: 600; }
-    .slide-progress-track {
-      height: 2px;
-      background: rgba(255, 255, 255, 0.25);
-      flex: 1;
-      overflow: hidden;
-    }
-    .slide-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: currentColor;
-      transition: width 0.25s linear;
-    }
-    .arrow-group { display: flex; gap: 10px; }
-    .icon-btn {
-      background: transparent;
-      border: 1px solid currentColor;
-      color: inherit;
-      padding: 7px 14px;
-      font-size: 0.82rem;
-      border-radius: 2px;
     }
 
     /* Gallery Latest Section */
-    .section-block {
+    .section-wrap {
       max-width: 1380px;
       margin: 0 auto;
-      padding: 76px 36px;
+      padding: 40px 36px 76px;
     }
-    .section-header {
+    .section-head {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       gap: 16px;
-      margin-bottom: 36px;
       padding-bottom: 14px;
-      border-bottom: 1px solid var(--ht-rule);
+      margin-bottom: 34px;
+      border-bottom: 1px solid var(--rule);
     }
-    .section-header h2 {
-      font-family: var(--font-serif);
+    .section-head h2 {
+      font-family: var(--serif);
       font-size: clamp(2rem, 3.2vw, 2.65rem);
       font-weight: 400;
       margin: 0;
     }
-    .latest-strip {
+    .section-note { font-size: 0.84rem; color: var(--muted); }
+    .cards-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(260px, 1fr));
       gap: 32px;
     }
-    .latest-card {
-      border: 1px solid #ece9e6;
-      background: #ffffff;
-      display: flex;
-      flex-direction: column;
-    }
-    .latest-card-media {
+    .card-item { display: flex; flex-direction: column; }
+    .card-thumb {
       aspect-ratio: 4 / 3;
-      background: #f5f3f0;
+      background: #f6f4f1;
+      border: 1px solid #ece8e4;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
-      text-align: center;
-      color: var(--ht-muted);
-      font-size: 0.85rem;
       overflow: hidden;
+      margin-bottom: 14px;
     }
-    .latest-card-media img {
+    .card-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
-    .latest-card-body { padding: 20px; }
-    .latest-card-body h3 {
-      font-family: var(--font-serif);
-      font-size: 1.4rem;
+    .card-item h3 {
+      font-family: var(--serif);
+      font-size: 1.45rem;
       font-weight: 500;
-      margin: 0 0 6px;
+      margin: 0 0 4px;
     }
-    .latest-card-meta { font-size: 0.85rem; color: var(--ht-muted); }
+    .card-meta { font-size: 0.85rem; color: var(--muted); }
 
     /* In Focus Section (#fbf4f4) */
-    .in-focus-wrap {
-      background: var(--ht-focus-bg);
-      padding: 80px 36px;
+    .focus-wrap {
+      background: var(--focus-bg);
       border-top: 1px solid #f0e6e6;
       border-bottom: 1px solid #f0e6e6;
+      padding: 76px 36px;
     }
-    .in-focus-inner { max-width: 1380px; margin: 0 auto; }
-    .focus-title-row {
+    .focus-inner { max-width: 1380px; margin: 0 auto; }
+    .focus-top {
       display: flex;
       align-items: center;
       gap: 24px;
-      margin-bottom: 38px;
+      margin-bottom: 36px;
     }
-    .focus-title-row h2 {
-      font-family: var(--font-serif);
+    .focus-top h2 {
+      font-family: var(--serif);
       font-size: clamp(2rem, 3.1vw, 2.6rem);
       font-weight: 400;
       margin: 0;
       white-space: nowrap;
     }
-    .focus-pan-track {
+    .pan-track {
       flex: 1;
       height: 1px;
       background: rgba(17, 17, 17, 0.14);
       position: relative;
       overflow: hidden;
     }
-    .focus-pan-line {
+    .pan-bar {
       position: absolute;
       inset: 0;
-      background: #111111;
+      background: var(--ink);
       transform: translateX(-100%);
       transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .in-focus-wrap.is-visible .focus-pan-line { transform: translateX(0%); }
-    @keyframes linePanRight { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .focus-wrap.is-visible .pan-bar { transform: translateX(0%); }
     .focus-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -290,88 +257,78 @@
       align-items: center;
     }
     .focus-grid h3 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 2.8vw, 2.45rem);
+      font-family: var(--serif);
+      font-size: clamp(1.85rem, 2.8vw, 2.4rem);
       font-weight: 400;
       margin: 0 0 8px;
     }
-    .focus-subtitle {
-      font-size: 0.9rem;
-      color: var(--ht-muted);
-      margin-bottom: 22px;
-    }
-    .focus-columns {
+    .focus-sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 20px; }
+    .focus-cols {
       column-count: 2;
       column-gap: 28px;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: #262626;
     }
-    .focus-columns p { margin-top: 0; }
-    .focus-art-box {
+    .focus-cols p { margin-top: 0; }
+    .focus-art {
       background: #ffffff;
-      padding: 18px;
       border: 1px solid #e9dfdf;
-      min-height: 280px;
+      padding: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
-      text-align: center;
-      color: var(--ht-muted);
-      font-size: 0.88rem;
     }
-    .focus-art-box img {
-      max-height: 400px;
-      width: auto;
+    .focus-art img {
       max-width: 100%;
-      object-fit: contain;
+      max-height: 410px;
+      height: auto;
       display: block;
+      object-fit: contain;
     }
 
-    /* Sign Up & Footer */
-    .signup-block {
+    /* Updates & Footer */
+    .signup-wrap {
       max-width: 1380px;
       margin: 0 auto;
-      padding: 68px 36px;
+      padding: 64px 36px;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 44px;
-      align-items: start;
-      border-bottom: 1px solid #ece9e6;
+      gap: 40px;
+      border-bottom: 1px solid var(--rule);
     }
-    .signup-block h2 {
-      font-family: var(--font-serif);
+    .signup-wrap h2 {
+      font-family: var(--serif);
       font-size: 1.95rem;
       font-weight: 400;
       margin: 0 0 10px;
     }
-    .signup-form-row {
+    .mail-box {
       display: flex;
       border: 1px solid #c9c5c0;
       background: #ffffff;
       margin-bottom: 14px;
     }
-    .signup-form-row input {
+    .mail-box input {
       flex: 1;
       border: 0;
       padding: 13px 16px;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       outline: none;
     }
-    .signup-form-row button {
-      background: var(--ht-navy);
+    .mail-box button {
+      background: var(--ink);
       color: #ffffff;
       border: 0;
       padding: 0 22px;
-      font-size: 0.88rem;
     }
-    .interests-grid {
+    .checks-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px 18px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: #333333;
     }
-    .site-footer {
+    footer {
       max-width: 1380px;
       margin: 0 auto;
       padding: 56px 36px 64px;
@@ -381,186 +338,165 @@
       grid-template-columns: 1.3fr 1fr 1fr;
       gap: 36px;
     }
-    .footer-grid h3 {
-      font-family: var(--font-serif);
+    footer h3 {
+      font-family: var(--serif);
       font-size: 1.25rem;
       font-weight: 500;
       margin: 0 0 12px;
     }
-    .footer-grid p, .footer-grid a {
-      font-size: 0.9rem;
-      color: var(--ht-muted);
+    footer p, footer a {
+      font-size: 0.88rem;
+      color: var(--muted);
       display: block;
       margin-bottom: 6px;
     }
-    .footer-grid a:hover {
-      color: var(--ht-ink);
-      text-decoration: underline;
-    }
+    footer a:hover { color: var(--ink); text-decoration: underline; }
     .footer-bottom {
       margin-top: 36px;
       padding-top: 20px;
-      border-top: 1px solid #ece9e6;
+      border-top: 1px solid var(--rule);
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.82rem;
-      color: var(--ht-muted);
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.8rem;
+      color: var(--muted);
     }
+
     @media (max-width: 900px) {
-      .hero-grid, .latest-strip, .focus-grid, .signup-block, .footer-grid { grid-template-columns: 1fr; }
-      .focus-columns { column-count: 1; }
-      .top-nav { display: none; }
+      .hero-shell { margin-bottom: 40px; }
+      .hero-inner, .cards-grid, .focus-grid, .signup-wrap, .footer-grid { grid-template-columns: 1fr; }
+      .overlap-frame { transform: none; }
+      .focus-cols { column-count: 1; }
+      .nav-row { display: none; }
     }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand-wordmark" href="#top">Cheryl Johnson</a>
-      <nav class="top-nav" aria-label="Primary Navigation">
+  <div class="hero-shell" id="heroShell">
+    <header class="header-bar">
+      <a class="brand-mark" href="#top">Cheryl Johnson</a>
+      <nav class="nav-row" aria-label="Primary Navigation">
         <a href="#gallery-latest">Gallery Latest</a>
         <a href="#in-focus">In Focus</a>
         <a href="#signup">Sign Up</a>
         <a href="#about">About</a>
         <a href="https://www.artsy.net/artist/cheryl-johnson" target="_blank" rel="noopener noreferrer">Artsy</a>
+        <button type="button" class="swatch-toggle" id="swatchBtn" aria-label="Switch hero color between Deep Forest Green and Orchid Magenta">Magenta Mode</button>
       </nav>
-    </div>
-  </header>
+    </header>
+
+    <section class="hero-inner" aria-label="Featured Artwork">
+      <div class="hero-copy">
+        <h1>Anytime Collage</h1>
+        <div class="hero-subtitle">28x38x0.1 in &bull; 1,064 sq in</div>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <div class="hero-meta">
+          <div>CJ-MOMA-2026-004 / FLAT-00112</div>
+          <div>$4,256.00 Retail ($4.00/sq in) &bull; $3,617.60 Trade (15% Off)</div>
+        </div>
+        <div class="hero-links">
+          <a href="#gallery-latest">Gallery Latest</a>
+          <a href="https://www.artsy.net/artist/cheryl-johnson" target="_blank" rel="noopener noreferrer">Artsy Profile</a>
+        </div>
+      </div>
+
+      <div class="overlap-frame">
+        <img
+          src="Anytime%20Collage_cheryl_johnson-Adobe_2.jpg"
+          alt="Anytime Collage by Cheryl Johnson (28x38x0.1 in)"
+          onerror="this.style.display='none';"
+        />
+      </div>
+    </section>
+  </div>
 
   <main id="top">
-    <section class="hero-banner" id="heroBanner" aria-label="Featured Works Banner">
-      <div class="hero-inner">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <h1 id="heroTitle">Anytime Collage</h1>
-            <div class="hero-subtitle" id="heroSubtitle">28x38x0.1 in &bull; 1,064 sq in</div>
-            <div class="hero-meta">
-              <span class="pan-rule" aria-hidden="true"></span>
-              <div id="heroLocation">CJ-MOMA-2026-004 / FLAT-00112</div>
-              <div id="heroStatusNote">$4,256.00 Retail ($4.00/sq in) &bull; $3,617.60 Trade (15% Off)</div>
-            </div>
-          </div>
-          <div class="hero-stage" id="heroStage">
-            <img id="heroImage" src="Anytime%20Collage_cheryl_johnson-Adobe_2.jpg" alt="Anytime Collage by Cheryl Johnson (28x38x0.1 in)" />
-          </div>
-        </div>
-
-        <div class="hero-controls">
-          <div class="slide-tabs" role="tablist" aria-label="Featured Slides">
-            <button class="slide-tab active" data-slide="0" role="tab" aria-selected="true">
-              <span>01</span>
-              <span class="slide-progress-track"><span class="slide-progress-fill" id="prog0"></span></span>
-            </button>
-            <button class="slide-tab" data-slide="1" role="tab" aria-selected="false">
-              <span>02</span>
-              <span class="slide-progress-track"><span class="slide-progress-fill" id="prog1"></span></span>
-            </button>
-            <button class="slide-tab" data-slide="2" role="tab" aria-selected="false">
-              <span>03</span>
-              <span class="slide-progress-track"><span class="slide-progress-fill" id="prog2"></span></span>
-            </button>
-          </div>
-          <div class="arrow-group">
-            <button class="icon-btn" id="prevSlideBtn" aria-label="Previous slide">&larr; Prev</button>
-            <button class="icon-btn" id="nextSlideBtn" aria-label="Next slide">Next &rarr;</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="gallery-latest" aria-labelledby="galleryLatestHeading">
-      <div class="section-header">
-        <h2 id="galleryLatestHeading">Gallery Latest</h2>
-        <span class="latest-card-meta">Sync Lock 0E81DE6F07F35E06 &bull; $4.00/sq in Standard</span>
+    <section class="section-wrap" id="gallery-latest" aria-labelledby="latestHeading">
+      <div class="section-head">
+        <h2 id="latestHeading">Gallery Latest</h2>
+        <span class="section-note">Direct Collector &amp; 15% Interior-Design Trade</span>
       </div>
 
-      <div class="latest-strip">
-        <article class="latest-card">
-          <div class="latest-card-media">
-            <img src="Anytime%20Collage_cheryl_johnson-Adobe_2.jpg" alt="Anytime Collage (CJ-MOMA-2026-004, 28x38x0.1 in)" onerror="this.remove();" />
+      <div class="cards-grid">
+        <article class="card-item">
+          <div class="card-thumb">
+            <img src="Anytime%20Collage_cheryl_johnson-Adobe_2.jpg" alt="Anytime Collage (28x38x0.1 in)" onerror="this.remove();" />
           </div>
-          <div class="latest-card-body">
-            <h3>Anytime Collage</h3>
-            <div class="latest-card-meta">CJ-MOMA-2026-004 / FLAT-00112 &bull; 28x38x0.1 in (1,064 sq in) &bull; $4,256.00 Retail / $3,617.60 Trade</div>
-          </div>
+          <h3>Anytime Collage</h3>
+          <div class="card-meta">28x38x0.1 in (1,064 sq in) &bull; $4,256.00 Retail / $3,617.60 Trade</div>
         </article>
 
-        <article class="latest-card">
-          <div class="latest-card-media">
+        <article class="card-item">
+          <div class="card-thumb">
             <img src="assets/Autumn%20Convergence-Cheryl_Johnson_Kathy_Craver01.JPG" alt="Autumn Convergence (30x40x1.5 in)" onerror="this.remove();" />
           </div>
-          <div class="latest-card-body">
-            <h3>Autumn Convergence</h3>
-            <div class="latest-card-meta">30&quot;x40&quot;x1.5&quot; (1,200 sq in) &bull; $4,800.00 Retail / $4,080.00 Trade &bull; Staged Drying</div>
-          </div>
+          <h3>Autumn Convergence</h3>
+          <div class="card-meta">30&quot;x40&quot;x1.5&quot; (1,200 sq in) &bull; $4,800.00 Retail / $4,080.00 Trade</div>
         </article>
 
-        <article class="latest-card">
-          <div class="latest-card-media">
-            <img src="assets/kathryn-permanent-collection-master.jpg" alt="Kathryn — Permanent Artist Collection Master" onerror="this.remove();" />
+        <article class="card-item">
+          <div class="card-thumb">
+            <img src="assets/kathryn-permanent-collection-master.jpg" alt="Kathryn — Private Artist Collection" onerror="this.remove();" />
           </div>
-          <div class="latest-card-body">
-            <h3>Kathryn</h3>
-            <div class="latest-card-meta">CJ-MOMA-2026-031-MASTER &bull; Private Artist Collection &mdash; Never for Sale</div>
-          </div>
+          <h3>Kathryn</h3>
+          <div class="card-meta">CJ-MOMA-2026-031-MASTER &bull; Private Artist Collection</div>
         </article>
       </div>
     </section>
 
-    <section class="in-focus-wrap" id="in-focus" aria-labelledby="inFocusHeading">
-      <div class="in-focus-inner">
-        <div class="focus-title-row">
-          <h2 id="inFocusHeading">In Focus</h2>
-          <div class="focus-pan-track" aria-hidden="true">
-            <div class="focus-pan-line"></div>
-          </div>
+    <section class="focus-wrap" id="in-focus" aria-labelledby="focusHeading">
+      <div class="focus-inner">
+        <div class="focus-top">
+          <h2 id="focusHeading">In Focus</h2>
+          <div class="pan-track" aria-hidden="true"><div class="pan-bar"></div></div>
         </div>
 
         <div class="focus-grid">
           <div>
             <h3>Anytime Collage</h3>
-            <div class="focus-subtitle">CJ-MOMA-2026-004 / FLAT-00112 &bull; 28x38x0.1 in (1,064 sq in)</div>
-            <div class="focus-columns">
-              <p>Layered tissue paper, paint, acrylic, and latex on paper anchor <em>Anytime Collage</em> at a $4,256.00 benchmark ($4.00/sq in; $3,617.60 15% To-The-Trade) as the active swap candidate for sold or zero-quantity legacy listings.</p>
-              <p>Collectors, art consultants, and interior designers can review artist credibility on <a href="https://www.artsy.net/artist/cheryl-johnson" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Artsy</a> alongside Cheryl&rsquo;s primary viewing rooms.</p>
+            <div class="focus-sub">CJ-MOMA-2026-004 / FLAT-00112 &bull; 28x38x0.1 in (1,064 sq in)</div>
+            <div class="focus-cols">
+              <p>Deep forest and emerald collage panels meet translucent magenta, cobalt, and raw ochre drips across a textured ground in <em>Anytime Collage</em>.</p>
+              <p>Available for direct collector acquisition and 15% interior-design trade support, with artist profile details on <a href="https://www.artsy.net/artist/cheryl-johnson" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Artsy</a>.</p>
             </div>
           </div>
-          <div class="focus-art-box">
+
+          <div class="focus-art">
             <img src="Anytime%20Collage_cheryl_johnson-Adobe_2.jpg" alt="Anytime Collage in focus" onerror="this.remove();" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="signup-block" id="signup" aria-labelledby="signupHeading">
+    <section class="signup-wrap" id="signup" aria-labelledby="signupHeading">
       <div>
         <h2 id="signupHeading">Sign up for updates</h2>
-        <p style="color: var(--ht-muted); font-size: 0.92rem; margin: 0;">
-          Receive studio releases, viewing room notes, and collector &amp; trade updates from Cheryl Johnson Fine Art.
+        <p style="color: var(--muted); margin: 0;">
+          Receive studio releases, viewing room notes, and collector or trade updates from Cheryl Johnson Fine Art.
         </p>
       </div>
-      <form onsubmit="event.preventDefault(); document.getElementById('signupMsg').textContent='Update preference noted for cheryljohnson.art.';">
-        <div class="signup-form-row">
+      <form onsubmit="event.preventDefault(); document.getElementById('signupStatus').textContent='Update preference noted for cheryljohnson.art.';">
+        <div class="mail-box">
           <input type="email" required aria-label="Enter your email address" placeholder="Enter your email address" />
           <button type="submit" aria-label="Submit email">&rarr;</button>
         </div>
-        <div class="interests-grid">
+        <div class="checks-row">
           <label><input type="checkbox" checked /> Viewing room releases</label>
-          <label><input type="checkbox" checked /> Trade &amp; designer notes</label>
-          <label><input type="checkbox" checked /> Studio &amp; archive news</label>
+          <label><input type="checkbox" checked /> Interior design trade</label>
+          <label><input type="checkbox" checked /> Studio &amp; archive notes</label>
           <label><input type="checkbox" checked /> New works</label>
         </div>
-        <div id="signupMsg" style="margin-top: 10px; font-size: 0.85rem; color: var(--ht-navy);"></div>
+        <div id="signupStatus" style="margin-top: 10px; font-size: 0.85rem;"></div>
       </form>
     </section>
   </main>
 
-  <footer class="site-footer" id="about">
+  <footer id="about">
     <div class="footer-grid">
       <div>
         <h3>About</h3>
-        <p>Cheryl Johnson (b. 1947) creates abstract expressionist paintings, mixed-media works, and collages with a $4.00/sq in benchmark and 15% interior-design trade support.</p>
+        <p>Cheryl Johnson (b. 1947) creates abstract expressionist works, collages, and mixed-media pieces for residential and commercial collections.</p>
       </div>
       <div>
         <h3>Addresses</h3>
@@ -575,104 +511,40 @@
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Cheryl Johnson Fine Art</span>
-      <span>Permanent Archive Lock: CJ-MOMA-2026-031-MASTER (Never for Sale)</span>
+      <span>Sync Lock 0E81DE6F07F35E06</span>
     </div>
   </footer>
 
   <script>
-    const slides = [
-      {
-        title: "Anytime Collage",
-        subtitle: "28x38x0.1 in · 1,064 sq in",
-        location: "CJ-MOMA-2026-004 / FLAT-00112",
-        status: "$4,256.00 Retail ($4.00/sq in) · $3,617.60 Trade (15% Off)",
-        img: "Anytime%20Collage_cheryl_johnson-Adobe_2.jpg",
-        alt: "Anytime Collage by Cheryl Johnson (28x38x0.1 in)",
-        bg: "#1e5d94",
-        fg: "#ffffff"
-      },
-      {
-        title: "Autumn Convergence",
-        subtitle: '30"x40"x1.5" · 1,200 sq in',
-        location: "Staged at 5712x4284 px while drying",
-        status: "$4,800.00 Retail ($4.00/sq in) · $4,080.00 Trade (15% Off)",
-        img: "assets/Autumn%20Convergence-Cheryl_Johnson_Kathy_Craver01.JPG",
-        alt: "Autumn Convergence by Cheryl Johnson (30x40x1.5 in)",
-        bg: "#31352e",
-        fg: "#f4f2ee"
-      },
-      {
-        title: "Kathryn",
-        subtitle: "40x30x1.5 in · CJ-MOMA-2026-031-MASTER",
-        location: "Private Artist Collection · Permanent Archive",
-        status: "Locked permanently in the Private Artist Collection (Never for Sale).",
-        img: "assets/kathryn-permanent-collection-master.jpg",
-        alt: "Kathryn — Permanent Artist Collection Master",
-        bg: "#f7eded",
-        fg: "#111111"
+    const shell = document.getElementById("heroShell");
+    const swatchBtn = document.getElementById("swatchBtn");
+    let useMagenta = false;
+    swatchBtn.addEventListener("click", () => {
+      useMagenta = !useMagenta;
+      if (useMagenta) {
+        shell.style.setProperty("--band-bg", "#C45B93");
+        shell.style.setProperty("--band-fg", "#ffffff");
+        shell.style.setProperty("--band-muted", "rgba(255, 255, 255, 0.92)");
+        shell.style.setProperty("--band-rule", "rgba(255, 255, 255, 0.45)");
+        swatchBtn.textContent = "Forest Green Mode";
+      } else {
+        shell.style.setProperty("--band-bg", "#095229");
+        shell.style.setProperty("--band-fg", "#f4f2ee");
+        shell.style.setProperty("--band-muted", "rgba(244, 242, 238, 0.82)");
+        shell.style.setProperty("--band-rule", "rgba(244, 242, 238, 0.35)");
+        swatchBtn.textContent = "Magenta Mode";
       }
-    ];
+    });
 
-    let currentIdx = 0;
-    let progressPct = 0;
-    const bannerEl = document.getElementById("heroBanner");
-    const titleEl = document.getElementById("heroTitle");
-    const subEl = document.getElementById("heroSubtitle");
-    const locEl = document.getElementById("heroLocation");
-    const noteEl = document.getElementById("heroStatusNote");
-    const stageEl = document.getElementById("heroStage");
-    const tabs = Array.from(document.querySelectorAll(".slide-tab"));
-    const fills = [0, 1, 2].map((i) => document.getElementById("prog" + i));
-
-    function renderSlide(idx) {
-      currentIdx = (idx + slides.length) % slides.length;
-      const s = slides[currentIdx];
-      bannerEl.style.setProperty("--hero-bg", s.bg);
-      bannerEl.style.setProperty("--hero-fg", s.fg);
-      titleEl.textContent = s.title;
-      subEl.textContent = s.subtitle;
-      locEl.textContent = s.location;
-      noteEl.textContent = s.status;
-
-      stageEl.innerHTML = "";
-      const img = document.createElement("img");
-      img.src = s.img;
-      img.alt = s.alt;
-      img.onerror = () => {
-        stageEl.innerHTML = `<div class="stage-fallback"><strong>${s.title}</strong><br/>${s.subtitle}<br/><span>${s.status}</span></div>`;
-      };
-      stageEl.appendChild(img);
-
-      tabs.forEach((t, i) => {
-        const active = i === currentIdx;
-        t.classList.toggle("active", active);
-        t.setAttribute("aria-selected", String(active));
-      });
-      progressPct = 0;
-      fills.forEach((f, i) => { f.style.width = i < currentIdx ? "100%" : "0%"; });
-    }
-
-    tabs.forEach((tab) => tab.addEventListener("click", () => renderSlide(Number(tab.dataset.slide))));
-    document.getElementById("prevSlideBtn").addEventListener("click", () => renderSlide(currentIdx - 1));
-    document.getElementById("nextSlideBtn").addEventListener("click", () => renderSlide(currentIdx + 1));
-
-    setInterval(() => {
-      progressPct += 2;
-      if (fills[currentIdx]) fills[currentIdx].style.width = Math.min(progressPct, 100) + "%";
-      if (progressPct >= 100) renderSlide(currentIdx + 1);
-    }, 120);
-
-    const focusSection = document.getElementById("in-focus");
-    if ("IntersectionObserver" in window && focusSection) {
+    const focusWrap = document.getElementById("in-focus");
+    if ("IntersectionObserver" in window && focusWrap) {
       const obs = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => { if (entry.isIntersecting) focusSection.classList.add("is-visible"); });
+        entries.forEach((entry) => { if (entry.isIntersecting) focusWrap.classList.add("is-visible"); });
       }, { threshold: 0.2 });
-      obs.observe(focusSection);
-    } else if (focusSection) {
-      focusSection.classList.add("is-visible");
+      obs.observe(focusWrap);
+    } else if (focusWrap) {
+      focusWrap.classList.add("is-visible");
     }
-
-    renderSlide(0);
   </script>
 </body>
 </html>
