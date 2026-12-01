@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'/><meta name='viewport' content='width=device-width,initial-scale=1.0'/>
+<title>Cheryl Johnson — Kathryn</title>
+<link href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap' rel='stylesheet'/>
+<style>
+:root{--serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',sans-serif}*{box-sizing:border-box}body{margin:0;background:#fff;color:#141414;font-family:var(--sans)}a{color:inherit;text-decoration:none}
+.top{max-width:1340px;margin:0 auto;padding:22px 36px;display:flex;justify-content:space-between;font-size:.85rem;color:#5d5d5d}
+.lay{max-width:1340px;margin:0 auto;padding:16px 36px 72px;display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:60px;align-items:start}
+h1{font-family:var(--serif);font-size:1.75rem;font-style:italic;font-weight:400;margin:4px 0 22px}.sp{font-size:.86rem;color:#5d5d5d;line-height:1.8;margin-bottom:26px}
+.inq{display:inline-block;border:1px solid #b8b3ae;padding:11px 34px;font-size:.86rem}.priv{display:inline-block;border:1px solid #d4cfc9;padding:10px 16px;font-size:.8rem;color:#5d5d5d}
+.st{position:relative;overflow:hidden;background:#faf8f6;border:1px solid #efece8;display:flex;justify-content:center;align-items:center;min-height:320px;cursor:zoom-in;touch-action:none}
+.st.wall{background:#f4f1ed;padding:44px 32px}.st.wall img{box-shadow:0 18px 36px rgba(0,0,0,.16);border:8px solid #fff}.st.z{cursor:zoom-out}
+.st img{max-width:100%;max-height:70vh;object-fit:contain;display:block;transition:transform .2s ease-out;user-select:none}
+@media(max-width:880px){.lay{grid-template-columns:1fr;gap:32px}}
+</style></head><body>
+<div class='top'><a href='../../index.html'>&larr; Back to Viewing Room</a><button id='wb' type='button' style='background:none;border:0;color:inherit;cursor:pointer;font:inherit'>Wall / Room Mode</button></div>
+<main class='lay'><aside><div style='font-weight:500'>Cheryl Johnson</div><h1>Kathryn</h1>
+<div class='sp'><div>b. 1947 · Private Archive</div><div>Mixed media on canvas</div><div>40 &times; 30 &times; 1.5 in. (101.6 &times; 76.2 &times; 3.8 cm)</div><div>Private Artist Collection — Not for Sale</div></div>
+<div class="priv">Permanent Archive — Not for Sale</div><div style='margin-top:18px;font-size:.82rem;color:#5d5d5d' id='msg'></div></aside>
+<div><div class='st' id='st'><img id='im' src='../../assets/kathryn-permanent-collection-master.jpg' alt='Kathryn' onerror="this.style.display='none'"/></div>
+<div style='display:flex;justify-content:space-between;font-size:.76rem;color:#5d5d5d;margin-top:8px'><span id='zt'>Click/touch image to zoom &bull; Move/drag to pan</span><button id='rz' type='button' style='background:none;border:0;color:inherit;cursor:pointer;text-decoration:underline'>Reset zoom</button></div></div></main>
+<script>const st=document.getElementById('st'),im=document.getElementById('im'),zt=document.getElementById('zt');let z=false;
+document.getElementById('wb').onclick=()=>{const w=st.classList.toggle('wall');document.getElementById('wb').textContent=w?'Gallery Frame Mode':'Wall / Room Mode';};
+function pan(x,y){if(!z)return;const r=st.getBoundingClientRect();im.style.transformOrigin=Math.max(0,Math.min(100,(x-r.left)/r.width*100))+'% '+Math.max(0,Math.min(100,(y-r.top)/r.height*100))+'%';im.style.transform='scale(2.1)';}
+function rst(){z=false;st.classList.remove('z');im.style.transform='scale(1)';im.style.transformOrigin='center center';zt.textContent='Click/touch image to zoom · Move/drag to pan';}
+st.onclick=e=>{z=!z;st.classList.toggle('z',z);if(z){pan(e.clientX,e.clientY);zt.textContent='Zoomed (2.1x) · Tap to reset';}else rst();};
+st.onpointermove=e=>{if(z)pan(e.clientX,e.clientY);};document.getElementById('rz').onclick=rst;</script></body></html>
