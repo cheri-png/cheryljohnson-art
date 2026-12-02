@@ -4,7 +4,6 @@
     "legacy_id": "anytime-collage",
     "slug": "anytime-collage",
     "title": "Anytime Collage",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Works on Paper & Stone Paper",
     "medium": "Collage with paint, acrylic, and latex on stone paper",
@@ -15,9 +14,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": true,
     "img_src": "assets/anytime-collage.jpg",
-    "insitu_src": "assets/insitu/anytime-collage-insitu.jpg",
     "url": "https://cheryljohnson.art/works/anytime-collage/"
   },
   {
@@ -25,7 +22,6 @@
     "legacy_id": "JW-2026-AC01",
     "slug": "autumn-convergence",
     "title": "Autumn Convergence",
-    "artist": "Cheryl Johnson & Kathy Craver",
     "year": 2026,
     "series": "Collaborative Mixed Media",
     "medium": "Mixed media on canvas",
@@ -36,9 +32,7 @@
     "availability": "Reserved",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": true,
     "img_src": "assets/autumn-convergence.jpg",
-    "insitu_src": "assets/insitu/autumn-convergence-insitu.jpg",
     "url": "https://cheryljohnson.art/works/autumn-convergence/"
   },
   {
@@ -46,7 +40,6 @@
     "legacy_id": "CJ-2026-031-MASTER",
     "slug": "kathryn",
     "title": "Kathryn",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Private Collection & Print Editions",
     "medium": "Limited Edition Print (Original: Mixed media on canvas)",
@@ -57,9 +50,7 @@
     "availability": "Private Collection",
     "edition_type": "Limited Edition Print",
     "location": "Private Collection",
-    "new_this_week": true,
     "img_src": "assets/kathryn.jpg",
-    "insitu_src": "assets/insitu/kathryn-insitu.jpg",
     "url": "https://cheryljohnson.art/works/kathryn/"
   },
   {
@@ -67,7 +58,6 @@
     "legacy_id": "dream-weaver",
     "slug": "dream-weaver",
     "title": "Dream Weaver",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -78,9 +68,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/dream-weaver.jpg",
-    "insitu_src": "assets/insitu/dream-weaver-insitu.jpg",
     "url": "https://cheryljohnson.art/works/dream-weaver/"
   },
   {
@@ -88,7 +76,6 @@
     "legacy_id": "black-swan",
     "slug": "values-black-swan-n-2020003-painting",
     "title": "Values\u2013Black Swan N\u00b02020003 Painting",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Works on Paper & Stone Paper",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -99,9 +86,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/values-black-swan-n-2020003-painting.jpg",
-    "insitu_src": "assets/insitu/values-black-swan-n-2020003-painting-insitu.jpg",
     "url": "https://cheryljohnson.art/works/values-black-swan-n-2020003-painting/"
   },
   {
@@ -109,7 +94,6 @@
     "legacy_id": "black-series-rush-1-framed-print-in-pewter",
     "slug": "black-series-rush-1-framed-print-in-pewter",
     "title": "Black Series: Rush 1 Framed Print in Pewter",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -120,9 +104,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/black-series-rush-1-framed-print-in-pewter.jpg",
-    "insitu_src": "assets/insitu/black-series-rush-1-framed-print-in-pewter-insitu.jpg",
     "url": "https://cheryljohnson.art/works/black-series-rush-1-framed-print-in-pewter/"
   },
   {
@@ -130,7 +112,6 @@
     "legacy_id": "windswept-earth",
     "slug": "windswept-earth",
     "title": "Windswept Earth",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -141,9 +122,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/windswept-earth.jpg",
-    "insitu_src": "assets/insitu/windswept-earth-insitu.jpg",
     "url": "https://cheryljohnson.art/works/windswept-earth/"
   },
   {
@@ -151,7 +130,6 @@
     "legacy_id": "autumn-secret-forest-framed-print",
     "slug": "autumn-secret-forest-framed-print",
     "title": "Autumn Secret Forest FRAMED PRINT",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -162,9 +140,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/autumn-secret-forest-framed-print.jpg",
-    "insitu_src": "assets/insitu/autumn-secret-forest-framed-print-insitu.jpg",
     "url": "https://cheryljohnson.art/works/autumn-secret-forest-framed-print/"
   },
   {
@@ -172,7 +148,6 @@
     "legacy_id": "backs-are-beautiful",
     "slug": "backs-are-beautiful-framed-luxury-print",
     "title": "Backs Are Beautiful-Framed Luxury Print",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -183,9 +158,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/backs-are-beautiful-framed-luxury-print.jpg",
-    "insitu_src": "assets/insitu/backs-are-beautiful-framed-luxury-print-insitu.jpg",
     "url": "https://cheryljohnson.art/works/backs-are-beautiful-framed-luxury-print/"
   },
   {
@@ -193,7 +166,6 @@
     "legacy_id": "tea-leaves-in-kauai-nbsp-painting",
     "slug": "tea-leaves-in-kauai",
     "title": "Tea Leaves in Kauai",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -204,9 +176,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/tea-leaves-in-kauai.jpg",
-    "insitu_src": "assets/insitu/tea-leaves-in-kauai-insitu.jpg",
     "url": "https://cheryljohnson.art/works/tea-leaves-in-kauai/"
   },
   {
@@ -214,7 +184,6 @@
     "legacy_id": "dream-moments",
     "slug": "dream-moments",
     "title": "Dream Moments",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -225,9 +194,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/dream-moments.jpg",
-    "insitu_src": "assets/insitu/dream-moments-insitu.jpg",
     "url": "https://cheryljohnson.art/works/dream-moments/"
   },
   {
@@ -235,7 +202,6 @@
     "legacy_id": "wysteria",
     "slug": "wysteria",
     "title": "Wysteria",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -246,9 +212,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/wysteria.jpg",
-    "insitu_src": "assets/insitu/wysteria-insitu.jpg",
     "url": "https://cheryljohnson.art/works/wysteria/"
   },
   {
@@ -256,7 +220,6 @@
     "legacy_id": "together-24spf001-framed-on-stone-paper",
     "slug": "together-24spf001-framed-on-stone-paper",
     "title": "Together 24SPF001 Framed on Stone Paper",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Works on Paper & Stone Paper",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -267,9 +230,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/together-24spf001-framed-on-stone-paper.jpg",
-    "insitu_src": "assets/insitu/together-24spf001-framed-on-stone-paper-insitu.jpg",
     "url": "https://cheryljohnson.art/works/together-24spf001-framed-on-stone-paper/"
   },
   {
@@ -277,7 +238,6 @@
     "legacy_id": "everywhere-no-2021004-painting",
     "slug": "everywhere-no-2021004-painting",
     "title": "Everywhere No. 2021004 Painting",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -288,9 +248,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/everywhere-no-2021004-painting.jpg",
-    "insitu_src": "assets/insitu/everywhere-no-2021004-painting-insitu.jpg",
     "url": "https://cheryljohnson.art/works/everywhere-no-2021004-painting/"
   },
   {
@@ -298,7 +256,6 @@
     "legacy_id": "piano-inspiration-purple-painting",
     "slug": "piano-inspiration-purple-painting",
     "title": "Piano Inspiration Purple Painting",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -309,9 +266,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/piano-inspiration-purple-painting.jpg",
-    "insitu_src": "assets/insitu/piano-inspiration-purple-painting-insitu.jpg",
     "url": "https://cheryljohnson.art/works/piano-inspiration-purple-painting/"
   },
   {
@@ -319,7 +274,6 @@
     "legacy_id": "remembering-argentina",
     "slug": "remembering-argentina",
     "title": "Remembering Argentina",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -330,9 +284,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/remembering-argentina.jpg",
-    "insitu_src": "assets/insitu/remembering-argentina-insitu.jpg",
     "url": "https://cheryljohnson.art/works/remembering-argentina/"
   },
   {
@@ -340,7 +292,6 @@
     "legacy_id": "amaranth-pink-oil-on-stone-paper",
     "slug": "amaranth-pink-oil-on-stone-paper",
     "title": "Amaranth Pink Oil on Stone Paper",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Works on Paper & Stone Paper",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -351,9 +302,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/amaranth-pink-oil-on-stone-paper.jpg",
-    "insitu_src": "assets/insitu/amaranth-pink-oil-on-stone-paper-insitu.jpg",
     "url": "https://cheryljohnson.art/works/amaranth-pink-oil-on-stone-paper/"
   },
   {
@@ -361,7 +310,6 @@
     "legacy_id": "3-secret-forest-magenta-blue",
     "slug": "3-secret-forest-magenta-blue",
     "title": "3 -Secret Forest Magenta Blue",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -372,9 +320,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/3-secret-forest-magenta-blue.jpg",
-    "insitu_src": "assets/insitu/3-secret-forest-magenta-blue-insitu.jpg",
     "url": "https://cheryljohnson.art/works/3-secret-forest-magenta-blue/"
   },
   {
@@ -382,7 +328,6 @@
     "legacy_id": "2-secret-forest-cerulean",
     "slug": "2-secret-forest-cerulean",
     "title": "2 -Secret Forest Cerulean",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -393,9 +338,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/2-secret-forest-cerulean.jpg",
-    "insitu_src": "assets/insitu/2-secret-forest-cerulean-insitu.jpg",
     "url": "https://cheryljohnson.art/works/2-secret-forest-cerulean/"
   },
   {
@@ -403,7 +346,6 @@
     "legacy_id": "1-secret-forest-chartreuse",
     "slug": "1-secret-forest-chartreuse",
     "title": "1-Secret Forest Chartreuse",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -414,9 +356,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/1-secret-forest-chartreuse.jpg",
-    "insitu_src": "assets/insitu/1-secret-forest-chartreuse-insitu.jpg",
     "url": "https://cheryljohnson.art/works/1-secret-forest-chartreuse/"
   },
   {
@@ -424,7 +364,6 @@
     "legacy_id": "secret-forest-3-magenta-blue",
     "slug": "secret-forest-3-magenta-blue",
     "title": "Secret Forest 3-Magenta Blue",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -435,9 +374,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/secret-forest-3-magenta-blue.jpg",
-    "insitu_src": "assets/insitu/secret-forest-3-magenta-blue-insitu.jpg",
     "url": "https://cheryljohnson.art/works/secret-forest-3-magenta-blue/"
   },
   {
@@ -445,7 +382,6 @@
     "legacy_id": "secret-forest-1-magenta-blue",
     "slug": "secret-forest-1-cerulean",
     "title": "Secret Forest 1-Cerulean",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -456,9 +392,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/secret-forest-1-cerulean.jpg",
-    "insitu_src": "assets/insitu/secret-forest-1-cerulean-insitu.jpg",
     "url": "https://cheryljohnson.art/works/secret-forest-1-cerulean/"
   },
   {
@@ -466,7 +400,6 @@
     "legacy_id": "secret-forest-1-chartreuse",
     "slug": "secret-forest-1-chartreuse",
     "title": "Secret Forest 1-Chartreuse",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -477,9 +410,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/secret-forest-1-chartreuse.jpg",
-    "insitu_src": "assets/insitu/secret-forest-1-chartreuse-insitu.jpg",
     "url": "https://cheryljohnson.art/works/secret-forest-1-chartreuse/"
   },
   {
@@ -487,7 +418,6 @@
     "legacy_id": "stop-worrying-be-happy",
     "slug": "stop-worrying-be-happy",
     "title": "Stop worrying be happy",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -498,9 +428,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/stop-worrying-be-happy.jpg",
-    "insitu_src": "assets/insitu/stop-worrying-be-happy-insitu.jpg",
     "url": "https://cheryljohnson.art/works/stop-worrying-be-happy/"
   },
   {
@@ -508,7 +436,6 @@
     "legacy_id": "napoli-formation",
     "slug": "napoli-formation",
     "title": "Napoli Formation",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -519,9 +446,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/napoli-formation.jpg",
-    "insitu_src": "assets/insitu/napoli-formation-insitu.jpg",
     "url": "https://cheryljohnson.art/works/napoli-formation/"
   },
   {
@@ -529,7 +454,6 @@
     "legacy_id": "remembering-kauai-sea",
     "slug": "remembering-kauai-sea",
     "title": "Remembering Kauai Sea",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -540,9 +464,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/remembering-kauai-sea.jpg",
-    "insitu_src": "assets/insitu/remembering-kauai-sea-insitu.jpg",
     "url": "https://cheryljohnson.art/works/remembering-kauai-sea/"
   },
   {
@@ -550,7 +472,6 @@
     "legacy_id": "golden-glow",
     "slug": "golden-glow",
     "title": "Golden Glow",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -561,9 +482,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/golden-glow.jpg",
-    "insitu_src": "assets/insitu/golden-glow-insitu.jpg",
     "url": "https://cheryljohnson.art/works/golden-glow/"
   },
   {
@@ -571,7 +490,6 @@
     "legacy_id": "triple-x-no-88-painting",
     "slug": "triple-x-no-88-painting",
     "title": "Triple X No. 88 Painting",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -582,9 +500,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/triple-x-no-88-painting.jpg",
-    "insitu_src": "assets/insitu/triple-x-no-88-painting-insitu.jpg",
     "url": "https://cheryljohnson.art/works/triple-x-no-88-painting/"
   },
   {
@@ -592,7 +508,6 @@
     "legacy_id": "titanic-series-1",
     "slug": "titanic-series-1",
     "title": "Titanic Series 1",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -603,9 +518,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/titanic-series-1.jpg",
-    "insitu_src": "assets/insitu/titanic-series-1-insitu.jpg",
     "url": "https://cheryljohnson.art/works/titanic-series-1/"
   },
   {
@@ -613,7 +526,6 @@
     "legacy_id": "sound-of-silence-1",
     "slug": "silence-my-heart",
     "title": "Silence My Heart",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -624,9 +536,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/silence-my-heart.jpg",
-    "insitu_src": "assets/insitu/silence-my-heart-insitu.jpg",
     "url": "https://cheryljohnson.art/works/silence-my-heart/"
   },
   {
@@ -634,7 +544,6 @@
     "legacy_id": "power-of-contrast",
     "slug": "power-of-contrast",
     "title": "Power of Contrast",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -645,9 +554,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/power-of-contrast.jpg",
-    "insitu_src": "assets/insitu/power-of-contrast-insitu.jpg",
     "url": "https://cheryljohnson.art/works/power-of-contrast/"
   },
   {
@@ -655,7 +562,6 @@
     "legacy_id": "mccolls-mystic-forest",
     "slug": "mccolls-mystic-forest",
     "title": "McColls Mystic Forest",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -666,9 +572,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/mccolls-mystic-forest.jpg",
-    "insitu_src": "assets/insitu/mccolls-mystic-forest-insitu.jpg",
     "url": "https://cheryljohnson.art/works/mccolls-mystic-forest/"
   },
   {
@@ -676,7 +580,6 @@
     "legacy_id": "anytime",
     "slug": "anytime",
     "title": "Anytime",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -687,9 +590,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/anytime.jpg",
-    "insitu_src": "assets/insitu/anytime-insitu.jpg",
     "url": "https://cheryljohnson.art/works/anytime/"
   },
   {
@@ -697,7 +598,6 @@
     "legacy_id": "more-joy-everyday",
     "slug": "more-joy-everyday",
     "title": "More Joy Everyday",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -708,9 +608,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/more-joy-everyday.jpg",
-    "insitu_src": "assets/insitu/more-joy-everyday-insitu.jpg",
     "url": "https://cheryljohnson.art/works/more-joy-everyday/"
   },
   {
@@ -718,7 +616,6 @@
     "legacy_id": "gentle-falls-the-rain-diptych-n-sf2019010-oil-painting",
     "slug": "gentle-falls-the-rain",
     "title": "Gentle Falls the Rain",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -729,9 +626,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/gentle-falls-the-rain.jpg",
-    "insitu_src": "assets/insitu/gentle-falls-the-rain-insitu.jpg",
     "url": "https://cheryljohnson.art/works/gentle-falls-the-rain/"
   },
   {
@@ -739,7 +634,6 @@
     "legacy_id": "sound-of-silence",
     "slug": "sound-of-silence",
     "title": "Sound of Silence",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -750,9 +644,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/sound-of-silence.jpg",
-    "insitu_src": "assets/insitu/sound-of-silence-insitu.jpg",
     "url": "https://cheryljohnson.art/works/sound-of-silence/"
   },
   {
@@ -760,7 +652,6 @@
     "legacy_id": "passionate-secret-forest-n-sf2019008-oil-painting",
     "slug": "passionate-secret-forest-n-sf2019008",
     "title": "Passionate Secret Forest N\u00b0SF2019008",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -771,9 +662,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/passionate-secret-forest-n-sf2019008.jpg",
-    "insitu_src": "assets/insitu/passionate-secret-forest-n-sf2019008-insitu.jpg",
     "url": "https://cheryljohnson.art/works/passionate-secret-forest-n-sf2019008/"
   },
   {
@@ -781,7 +670,6 @@
     "legacy_id": "red-ballon-framed-limited-edition-print",
     "slug": "red-ballon-framed-limited-edition-print",
     "title": "Red Ballon Framed Limited Edition Print",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -792,9 +680,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/red-ballon-framed-limited-edition-print.jpg",
-    "insitu_src": "assets/insitu/red-ballon-framed-limited-edition-print-insitu.jpg",
     "url": "https://cheryljohnson.art/works/red-ballon-framed-limited-edition-print/"
   },
   {
@@ -802,7 +688,6 @@
     "legacy_id": "red-balloon-limited-edition-framed-print",
     "slug": "red-balloon-limited-edition-framed-print",
     "title": "RED BALLOON LIMITED EDITION FRAMED PRINT",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -813,9 +698,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/red-balloon-limited-edition-framed-print.jpg",
-    "insitu_src": "assets/insitu/red-balloon-limited-edition-framed-print-insitu.jpg",
     "url": "https://cheryljohnson.art/works/red-balloon-limited-edition-framed-print/"
   },
   {
@@ -823,7 +706,6 @@
     "legacy_id": "ethereal",
     "slug": "ethereal",
     "title": "Ethereal",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -834,9 +716,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/ethereal.jpg",
-    "insitu_src": "assets/insitu/ethereal-insitu.jpg",
     "url": "https://cheryljohnson.art/works/ethereal/"
   },
   {
@@ -844,7 +724,6 @@
     "legacy_id": "daybreak-morning",
     "slug": "daybreak-morning",
     "title": "Daybreak Morning",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -855,9 +734,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/daybreak-morning.jpg",
-    "insitu_src": "assets/insitu/daybreak-morning-insitu.jpg",
     "url": "https://cheryljohnson.art/works/daybreak-morning/"
   },
   {
@@ -865,7 +742,6 @@
     "legacy_id": "rooster-in-christmas-flowered-lei-acrylic-print",
     "slug": "rooster-in-christmas-lei-print-framed-on-watercolor-paper",
     "title": "Rooster in Christmas Lei PRINT Framed on Watercolor Paper",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "Limited Edition Prints",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -876,9 +752,7 @@
     "availability": "Available",
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/rooster-in-christmas-lei-print-framed-on-watercolor-paper.jpg",
-    "insitu_src": "assets/insitu/rooster-in-christmas-lei-print-framed-on-watercolor-paper-insitu.jpg",
     "url": "https://cheryljohnson.art/works/rooster-in-christmas-lei-print-framed-on-watercolor-paper/"
   },
   {
@@ -886,7 +760,6 @@
     "legacy_id": "unfolding-original-oil-on-canvas",
     "slug": "unfolding-original-oil-on-canvas",
     "title": "Unfolding Original Oil on Canvas",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -897,9 +770,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/unfolding-original-oil-on-canvas.jpg",
-    "insitu_src": "assets/insitu/unfolding-original-oil-on-canvas-insitu.jpg",
     "url": "https://cheryljohnson.art/works/unfolding-original-oil-on-canvas/"
   },
   {
@@ -907,7 +778,6 @@
     "legacy_id": "titanic-series-iii",
     "slug": "titanic-series-iii",
     "title": "Titanic Series III",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -918,9 +788,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/titanic-series-iii.jpg",
-    "insitu_src": "assets/insitu/titanic-series-iii-insitu.jpg",
     "url": "https://cheryljohnson.art/works/titanic-series-iii/"
   },
   {
@@ -928,7 +796,6 @@
     "legacy_id": "titanic-series-ii",
     "slug": "titanic-series-ii",
     "title": "Titanic Series II",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -939,9 +806,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/titanic-series-ii.jpg",
-    "insitu_src": "assets/insitu/titanic-series-ii-insitu.jpg",
     "url": "https://cheryljohnson.art/works/titanic-series-ii/"
   },
   {
@@ -949,7 +814,6 @@
     "legacy_id": "titanic-series-i",
     "slug": "titanic-series-i-big-boat",
     "title": "Titanic Series I-Big Boat",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -960,9 +824,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/titanic-series-i-big-boat.jpg",
-    "insitu_src": "assets/insitu/titanic-series-i-big-boat-insitu.jpg",
     "url": "https://cheryljohnson.art/works/titanic-series-i-big-boat/"
   },
   {
@@ -970,7 +832,6 @@
     "legacy_id": "wish",
     "slug": "wish",
     "title": "Wish",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -981,9 +842,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/wish.jpg",
-    "insitu_src": "assets/insitu/wish-insitu.jpg",
     "url": "https://cheryljohnson.art/works/wish/"
   },
   {
@@ -991,7 +850,6 @@
     "legacy_id": "fabulous",
     "slug": "fabulous",
     "title": "Fabulous",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1002,9 +860,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/fabulous.jpg",
-    "insitu_src": "assets/insitu/fabulous-insitu.jpg",
     "url": "https://cheryljohnson.art/works/fabulous/"
   },
   {
@@ -1012,7 +868,6 @@
     "legacy_id": "looking-through",
     "slug": "looking-through",
     "title": "Looking Through",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1023,9 +878,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/looking-through.jpg",
-    "insitu_src": "assets/insitu/looking-through-insitu.jpg",
     "url": "https://cheryljohnson.art/works/looking-through/"
   },
   {
@@ -1033,7 +886,6 @@
     "legacy_id": "criss-cross",
     "slug": "criss-cross",
     "title": "Criss Cross",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1044,9 +896,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/criss-cross.jpg",
-    "insitu_src": "assets/insitu/criss-cross-insitu.jpg",
     "url": "https://cheryljohnson.art/works/criss-cross/"
   },
   {
@@ -1054,7 +904,6 @@
     "legacy_id": "in-love-with-franz-kline",
     "slug": "in-love-with-franz-kline",
     "title": "In Love with Franz Kline",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1065,9 +914,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/in-love-with-franz-kline.jpg",
-    "insitu_src": "assets/insitu/in-love-with-franz-kline-insitu.jpg",
     "url": "https://cheryljohnson.art/works/in-love-with-franz-kline/"
   },
   {
@@ -1075,7 +922,6 @@
     "legacy_id": "night-shade",
     "slug": "night-shade",
     "title": "Night Shade",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1086,9 +932,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/night-shade.jpg",
-    "insitu_src": "assets/insitu/night-shade-insitu.jpg",
     "url": "https://cheryljohnson.art/works/night-shade/"
   },
   {
@@ -1096,7 +940,6 @@
     "legacy_id": "yellow-poppy-right",
     "slug": "yellow-poppy-right",
     "title": "YELLOW POPPY RIGHT",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1107,9 +950,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/yellow-poppy-right.jpg",
-    "insitu_src": "assets/insitu/yellow-poppy-right-insitu.jpg",
     "url": "https://cheryljohnson.art/works/yellow-poppy-right/"
   },
   {
@@ -1117,7 +958,6 @@
     "legacy_id": "blue-passion-oil-on-canvas",
     "slug": "blue-passion",
     "title": "Blue Passion",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1128,9 +968,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/blue-passion.jpg",
-    "insitu_src": "assets/insitu/blue-passion-insitu.jpg",
     "url": "https://cheryljohnson.art/works/blue-passion/"
   },
   {
@@ -1138,7 +976,6 @@
     "legacy_id": "spanning-time-n-2019017",
     "slug": "spanning-time-n-2019017",
     "title": "Spanning Time N\u00b02019017",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1149,9 +986,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/spanning-time-n-2019017.jpg",
-    "insitu_src": "assets/insitu/spanning-time-n-2019017-insitu.jpg",
     "url": "https://cheryljohnson.art/works/spanning-time-n-2019017/"
   },
   {
@@ -1159,7 +994,6 @@
     "legacy_id": "summer-song",
     "slug": "summer-song",
     "title": "Summer Song",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1170,9 +1004,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/summer-song.jpg",
-    "insitu_src": "assets/insitu/summer-song-insitu.jpg",
     "url": "https://cheryljohnson.art/works/summer-song/"
   },
   {
@@ -1180,7 +1012,6 @@
     "legacy_id": "deep-strata",
     "slug": "deep-strata",
     "title": "Deep Strata",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1191,9 +1022,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/deep-strata.jpg",
-    "insitu_src": "assets/insitu/deep-strata-insitu.jpg",
     "url": "https://cheryljohnson.art/works/deep-strata/"
   },
   {
@@ -1201,7 +1030,6 @@
     "legacy_id": "blue-bird-layer-layer",
     "slug": "layer-layer-blue-bird-38-w-x-28-h",
     "title": "Layer Layer Blue Bird  38 W x 28 H",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1212,9 +1040,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/layer-layer-blue-bird-38-w-x-28-h.jpg",
-    "insitu_src": "assets/insitu/layer-layer-blue-bird-38-w-x-28-h-insitu.jpg",
     "url": "https://cheryljohnson.art/works/layer-layer-blue-bird-38-w-x-28-h/"
   },
   {
@@ -1222,7 +1048,6 @@
     "legacy_id": "magical",
     "slug": "magical",
     "title": "Magical",
-    "artist": "Cheryl Johnson",
     "year": 2026,
     "series": "On The Surface & Collection",
     "medium": "Mixed media / Fine art (confirm medium in studio notes)",
@@ -1233,9 +1058,7 @@
     "availability": "Available",
     "edition_type": "Unique",
     "location": "Charlotte Studio",
-    "new_this_week": false,
     "img_src": "assets/magical.jpg",
-    "insitu_src": "assets/insitu/magical-insitu.jpg",
     "url": "https://cheryljohnson.art/works/magical/"
   }
 ]
