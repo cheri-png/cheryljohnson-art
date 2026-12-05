@@ -15,7 +15,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/anytime-collage.jpg",
-    "url": "https://cheryljohnson.art/works/anytime-collage/"
+    "url": "https://cheryljohnson.art/works/anytime-collage/",
+    "image": "assets/catalog/cheryl-johnson-anytime-collage.jpg",
+    "alt": "Anytime Collage, original in collage with paint, acrylic, and latex on stone paper by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-MIX-2026-001",
@@ -33,7 +35,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/autumn-convergence.jpg",
-    "url": "https://cheryljohnson.art/works/autumn-convergence/"
+    "url": "https://cheryljohnson.art/works/autumn-convergence/",
+    "image": "assets/catalog/cheryl-johnson-autumn-convergence.jpg",
+    "alt": "Autumn Convergence, original in mixed media on canvas by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-001",
@@ -51,7 +55,10 @@
     "edition_type": "Limited Edition Print",
     "location": "Private Collection",
     "img_src": "assets/kathryn.jpg",
-    "url": "https://cheryljohnson.art/works/kathryn/"
+    "url": "https://cheryljohnson.art/works/kathryn/",
+    "status": "Private Collection",
+    "image": "assets/catalog/cheryl-johnson-kathryn.jpg",
+    "alt": "Kathryn, original in limited edition print (original: mixed media on canvas) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-002",
@@ -69,7 +76,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/dream-weaver.jpg",
-    "url": "https://cheryljohnson.art/works/dream-weaver/"
+    "url": "https://cheryljohnson.art/works/dream-weaver/",
+    "image": "assets/catalog/cheryl-johnson-dream-weaver.jpg",
+    "alt": "Dream Weaver, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-WOP-2026-003",
@@ -87,7 +96,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/values-black-swan-n-2020003-painting.jpg",
-    "url": "https://cheryljohnson.art/works/values-black-swan-n-2020003-painting/"
+    "url": "https://cheryljohnson.art/works/values-black-swan-n-2020003-painting/",
+    "image": "assets/catalog/cheryl-johnson-values-black-swan-n-2020003.jpg",
+    "alt": "Values\u2013Black Swan N\u00b02020003 Painting, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-004",
@@ -105,7 +116,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/black-series-rush-1-framed-print-in-pewter.jpg",
-    "url": "https://cheryljohnson.art/works/black-series-rush-1-framed-print-in-pewter/"
+    "url": "https://cheryljohnson.art/works/black-series-rush-1-framed-print-in-pewter/",
+    "image": "assets/catalog/cheryl-johnson-black-series-rush-1-framed.jpg",
+    "alt": "Black Series: Rush 1 Framed Print in Pewter, original in mixed media / fine art (confirm medium in studio notes) by Cheryl J"
   },
   {
     "accession_id": "CJ-PTG-2026-005",
@@ -123,7 +136,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/windswept-earth.jpg",
-    "url": "https://cheryljohnson.art/works/windswept-earth/"
+    "url": "https://cheryljohnson.art/works/windswept-earth/",
+    "image": "assets/catalog/cheryl-johnson-windswept-earth.jpg",
+    "alt": "Windswept Earth, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-006",
@@ -141,7 +156,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/autumn-secret-forest-framed-print.jpg",
-    "url": "https://cheryljohnson.art/works/autumn-secret-forest-framed-print/"
+    "url": "https://cheryljohnson.art/works/autumn-secret-forest-framed-print/",
+    "image": "assets/catalog/cheryl-johnson-autumn-secret-forest-framed.jpg",
+    "alt": "Autumn Secret Forest FRAMED PRINT, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-007",
@@ -159,7 +176,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/backs-are-beautiful-framed-luxury-print.jpg",
-    "url": "https://cheryljohnson.art/works/backs-are-beautiful-framed-luxury-print/"
+    "url": "https://cheryljohnson.art/works/backs-are-beautiful-framed-luxury-print/",
+    "image": "assets/catalog/cheryl-johnson-backs-are-beautiful-framed.jpg",
+    "alt": "Backs Are Beautiful-Framed Luxury Print, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johns"
   },
   {
     "accession_id": "CJ-PTG-2026-008",
@@ -177,7 +196,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/tea-leaves-in-kauai.jpg",
-    "url": "https://cheryljohnson.art/works/tea-leaves-in-kauai/"
+    "url": "https://cheryljohnson.art/works/tea-leaves-in-kauai/",
+    "image": "assets/catalog/cheryl-johnson-tea-leaves-in-kauai.jpg",
+    "alt": "Tea Leaves in Kauai, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-009",
@@ -195,7 +216,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/dream-moments.jpg",
-    "url": "https://cheryljohnson.art/works/dream-moments/"
+    "url": "https://cheryljohnson.art/works/dream-moments/",
+    "image": "assets/catalog/cheryl-johnson-dream-moments.jpg",
+    "alt": "Dream Moments, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-010",
@@ -213,7 +236,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/wysteria.jpg",
-    "url": "https://cheryljohnson.art/works/wysteria/"
+    "url": "https://cheryljohnson.art/works/wysteria/",
+    "image": "assets/catalog/cheryl-johnson-wysteria.jpg",
+    "alt": "Wysteria, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-WOP-2026-011",
@@ -231,7 +256,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/together-24spf001-framed-on-stone-paper.jpg",
-    "url": "https://cheryljohnson.art/works/together-24spf001-framed-on-stone-paper/"
+    "url": "https://cheryljohnson.art/works/together-24spf001-framed-on-stone-paper/",
+    "image": "assets/catalog/cheryl-johnson-together-24spf001-framed-on.jpg",
+    "alt": "Together 24SPF001 Framed on Stone Paper, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johns"
   },
   {
     "accession_id": "CJ-PTG-2026-012",
@@ -249,7 +276,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/everywhere-no-2021004-painting.jpg",
-    "url": "https://cheryljohnson.art/works/everywhere-no-2021004-painting/"
+    "url": "https://cheryljohnson.art/works/everywhere-no-2021004-painting/",
+    "image": "assets/catalog/cheryl-johnson-everywhere-no-2021004.jpg",
+    "alt": "Everywhere No. 2021004 Painting, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-013",
@@ -267,7 +296,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/piano-inspiration-purple-painting.jpg",
-    "url": "https://cheryljohnson.art/works/piano-inspiration-purple-painting/"
+    "url": "https://cheryljohnson.art/works/piano-inspiration-purple-painting/",
+    "image": "assets/catalog/cheryl-johnson-piano-inspiration-purple.jpg",
+    "alt": "Piano Inspiration Purple Painting, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-014",
@@ -285,7 +316,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/remembering-argentina.jpg",
-    "url": "https://cheryljohnson.art/works/remembering-argentina/"
+    "url": "https://cheryljohnson.art/works/remembering-argentina/",
+    "image": "assets/catalog/cheryl-johnson-remembering-argentina.jpg",
+    "alt": "Remembering Argentina, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-WOP-2026-015",
@@ -303,7 +336,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/amaranth-pink-oil-on-stone-paper.jpg",
-    "url": "https://cheryljohnson.art/works/amaranth-pink-oil-on-stone-paper/"
+    "url": "https://cheryljohnson.art/works/amaranth-pink-oil-on-stone-paper/",
+    "image": "assets/catalog/cheryl-johnson-amaranth-pink-oil-on-stone.jpg",
+    "alt": "Amaranth Pink Oil on Stone Paper, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-016",
@@ -321,7 +356,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/3-secret-forest-magenta-blue.jpg",
-    "url": "https://cheryljohnson.art/works/3-secret-forest-magenta-blue/"
+    "url": "https://cheryljohnson.art/works/3-secret-forest-magenta-blue/",
+    "image": "assets/catalog/cheryl-johnson-3-secret-forest-magenta-blue.jpg",
+    "alt": "3 -Secret Forest Magenta Blue, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-017",
@@ -339,7 +376,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/2-secret-forest-cerulean.jpg",
-    "url": "https://cheryljohnson.art/works/2-secret-forest-cerulean/"
+    "url": "https://cheryljohnson.art/works/2-secret-forest-cerulean/",
+    "image": "assets/catalog/cheryl-johnson-2-secret-forest-cerulean.jpg",
+    "alt": "2 -Secret Forest Cerulean, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-018",
@@ -357,7 +396,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/1-secret-forest-chartreuse.jpg",
-    "url": "https://cheryljohnson.art/works/1-secret-forest-chartreuse/"
+    "url": "https://cheryljohnson.art/works/1-secret-forest-chartreuse/",
+    "image": "assets/catalog/cheryl-johnson-1-secret-forest-chartreuse.jpg",
+    "alt": "1-Secret Forest Chartreuse, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-019",
@@ -375,7 +416,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/secret-forest-3-magenta-blue.jpg",
-    "url": "https://cheryljohnson.art/works/secret-forest-3-magenta-blue/"
+    "url": "https://cheryljohnson.art/works/secret-forest-3-magenta-blue/",
+    "image": "assets/catalog/cheryl-johnson-secret-forest-3-magenta-blue.jpg",
+    "alt": "Secret Forest 3-Magenta Blue, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-020",
@@ -393,7 +436,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/secret-forest-1-cerulean.jpg",
-    "url": "https://cheryljohnson.art/works/secret-forest-1-cerulean/"
+    "url": "https://cheryljohnson.art/works/secret-forest-1-cerulean/",
+    "image": "assets/catalog/cheryl-johnson-secret-forest-1-cerulean.jpg",
+    "alt": "Secret Forest 1-Cerulean, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-021",
@@ -411,7 +456,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/secret-forest-1-chartreuse.jpg",
-    "url": "https://cheryljohnson.art/works/secret-forest-1-chartreuse/"
+    "url": "https://cheryljohnson.art/works/secret-forest-1-chartreuse/",
+    "image": "assets/catalog/cheryl-johnson-secret-forest-1-chartreuse.jpg",
+    "alt": "Secret Forest 1-Chartreuse, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-022",
@@ -429,7 +476,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/stop-worrying-be-happy.jpg",
-    "url": "https://cheryljohnson.art/works/stop-worrying-be-happy/"
+    "url": "https://cheryljohnson.art/works/stop-worrying-be-happy/",
+    "image": "assets/catalog/cheryl-johnson-stop-worrying-be-happy.jpg",
+    "alt": "Stop worrying be happy, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-023",
@@ -447,7 +496,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/napoli-formation.jpg",
-    "url": "https://cheryljohnson.art/works/napoli-formation/"
+    "url": "https://cheryljohnson.art/works/napoli-formation/",
+    "image": "assets/catalog/cheryl-johnson-napoli-formation.jpg",
+    "alt": "Napoli Formation, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-024",
@@ -465,7 +516,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/remembering-kauai-sea.jpg",
-    "url": "https://cheryljohnson.art/works/remembering-kauai-sea/"
+    "url": "https://cheryljohnson.art/works/remembering-kauai-sea/",
+    "image": "assets/catalog/cheryl-johnson-remembering-kauai-sea.jpg",
+    "alt": "Remembering Kauai Sea, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-025",
@@ -483,7 +536,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/golden-glow.jpg",
-    "url": "https://cheryljohnson.art/works/golden-glow/"
+    "url": "https://cheryljohnson.art/works/golden-glow/",
+    "image": "assets/catalog/cheryl-johnson-golden-glow.jpg",
+    "alt": "Golden Glow, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-026",
@@ -501,7 +556,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/triple-x-no-88-painting.jpg",
-    "url": "https://cheryljohnson.art/works/triple-x-no-88-painting/"
+    "url": "https://cheryljohnson.art/works/triple-x-no-88-painting/",
+    "image": "assets/catalog/cheryl-johnson-triple-x-no-88-painting.jpg",
+    "alt": "Triple X No. 88 Painting, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-027",
@@ -519,7 +576,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/titanic-series-1.jpg",
-    "url": "https://cheryljohnson.art/works/titanic-series-1/"
+    "url": "https://cheryljohnson.art/works/titanic-series-1/",
+    "image": "assets/catalog/cheryl-johnson-titanic-series-1.jpg",
+    "alt": "Titanic Series 1, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-028",
@@ -537,7 +596,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/silence-my-heart.jpg",
-    "url": "https://cheryljohnson.art/works/silence-my-heart/"
+    "url": "https://cheryljohnson.art/works/silence-my-heart/",
+    "image": "assets/catalog/cheryl-johnson-silence-my-heart.jpg",
+    "alt": "Silence My Heart, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-029",
@@ -555,7 +616,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/power-of-contrast.jpg",
-    "url": "https://cheryljohnson.art/works/power-of-contrast/"
+    "url": "https://cheryljohnson.art/works/power-of-contrast/",
+    "image": "assets/catalog/cheryl-johnson-power-of-contrast.jpg",
+    "alt": "Power of Contrast, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-030",
@@ -573,7 +636,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/mccolls-mystic-forest.jpg",
-    "url": "https://cheryljohnson.art/works/mccolls-mystic-forest/"
+    "url": "https://cheryljohnson.art/works/mccolls-mystic-forest/",
+    "image": "assets/catalog/cheryl-johnson-mccolls-mystic-forest.jpg",
+    "alt": "McColls Mystic Forest, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-031",
@@ -591,7 +656,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/anytime.jpg",
-    "url": "https://cheryljohnson.art/works/anytime/"
+    "url": "https://cheryljohnson.art/works/anytime/",
+    "image": "assets/catalog/cheryl-johnson-anytime.jpg",
+    "alt": "Anytime, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-032",
@@ -609,7 +676,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/more-joy-everyday.jpg",
-    "url": "https://cheryljohnson.art/works/more-joy-everyday/"
+    "url": "https://cheryljohnson.art/works/more-joy-everyday/",
+    "image": "assets/catalog/cheryl-johnson-more-joy-everyday.jpg",
+    "alt": "More Joy Everyday, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-033",
@@ -627,7 +696,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/gentle-falls-the-rain.jpg",
-    "url": "https://cheryljohnson.art/works/gentle-falls-the-rain/"
+    "url": "https://cheryljohnson.art/works/gentle-falls-the-rain/",
+    "image": "assets/catalog/cheryl-johnson-gentle-falls-the-rain.jpg",
+    "alt": "Gentle Falls the Rain, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-034",
@@ -645,7 +716,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/sound-of-silence.jpg",
-    "url": "https://cheryljohnson.art/works/sound-of-silence/"
+    "url": "https://cheryljohnson.art/works/sound-of-silence/",
+    "image": "assets/catalog/cheryl-johnson-sound-of-silence.jpg",
+    "alt": "Sound of Silence, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-035",
@@ -663,7 +736,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/passionate-secret-forest-n-sf2019008.jpg",
-    "url": "https://cheryljohnson.art/works/passionate-secret-forest-n-sf2019008/"
+    "url": "https://cheryljohnson.art/works/passionate-secret-forest-n-sf2019008/",
+    "image": "assets/catalog/cheryl-johnson-passionate-secret-forest-n.jpg",
+    "alt": "Passionate Secret Forest N\u00b0SF2019008, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-036",
@@ -681,7 +756,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/red-ballon-framed-limited-edition-print.jpg",
-    "url": "https://cheryljohnson.art/works/red-ballon-framed-limited-edition-print/"
+    "url": "https://cheryljohnson.art/works/red-ballon-framed-limited-edition-print/",
+    "image": "assets/catalog/cheryl-johnson-red-ballon-framed-limited.jpg",
+    "alt": "Red Ballon Framed Limited Edition Print, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johns"
   },
   {
     "accession_id": "CJ-PRT-2026-037",
@@ -699,7 +776,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/red-balloon-limited-edition-framed-print.jpg",
-    "url": "https://cheryljohnson.art/works/red-balloon-limited-edition-framed-print/"
+    "url": "https://cheryljohnson.art/works/red-balloon-limited-edition-framed-print/",
+    "image": "assets/catalog/cheryl-johnson-red-balloon-limited-edition.jpg",
+    "alt": "RED BALLOON LIMITED EDITION FRAMED PRINT, original in mixed media / fine art (confirm medium in studio notes) by Cheryl John"
   },
   {
     "accession_id": "CJ-PTG-2026-038",
@@ -717,7 +796,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/ethereal.jpg",
-    "url": "https://cheryljohnson.art/works/ethereal/"
+    "url": "https://cheryljohnson.art/works/ethereal/",
+    "image": "assets/catalog/cheryl-johnson-ethereal.jpg",
+    "alt": "Ethereal, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-039",
@@ -735,7 +816,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/daybreak-morning.jpg",
-    "url": "https://cheryljohnson.art/works/daybreak-morning/"
+    "url": "https://cheryljohnson.art/works/daybreak-morning/",
+    "image": "assets/catalog/cheryl-johnson-daybreak-morning.jpg",
+    "alt": "Daybreak Morning, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PRT-2026-040",
@@ -753,7 +836,9 @@
     "edition_type": "Limited Edition Print",
     "location": "Charlotte Studio",
     "img_src": "assets/rooster-in-christmas-lei-print-framed-on-watercolor-paper.jpg",
-    "url": "https://cheryljohnson.art/works/rooster-in-christmas-lei-print-framed-on-watercolor-paper/"
+    "url": "https://cheryljohnson.art/works/rooster-in-christmas-lei-print-framed-on-watercolor-paper/",
+    "image": "assets/catalog/cheryl-johnson-rooster-in-christmas-lei.jpg",
+    "alt": "Rooster in Christmas Lei PRINT Framed on Watercolor Paper, original in mixed media / fine art (confirm medium in studio note"
   },
   {
     "accession_id": "CJ-PTG-2026-041",
@@ -771,7 +856,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/unfolding-original-oil-on-canvas.jpg",
-    "url": "https://cheryljohnson.art/works/unfolding-original-oil-on-canvas/"
+    "url": "https://cheryljohnson.art/works/unfolding-original-oil-on-canvas/",
+    "image": "assets/catalog/cheryl-johnson-unfolding-original-oil-on.jpg",
+    "alt": "Unfolding Original Oil on Canvas, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-042",
@@ -789,7 +876,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/titanic-series-iii.jpg",
-    "url": "https://cheryljohnson.art/works/titanic-series-iii/"
+    "url": "https://cheryljohnson.art/works/titanic-series-iii/",
+    "image": "assets/catalog/cheryl-johnson-titanic-series-iii.jpg",
+    "alt": "Titanic Series III, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-043",
@@ -807,7 +896,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/titanic-series-ii.jpg",
-    "url": "https://cheryljohnson.art/works/titanic-series-ii/"
+    "url": "https://cheryljohnson.art/works/titanic-series-ii/",
+    "image": "assets/catalog/cheryl-johnson-titanic-series-ii.jpg",
+    "alt": "Titanic Series II, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-044",
@@ -825,7 +916,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/titanic-series-i-big-boat.jpg",
-    "url": "https://cheryljohnson.art/works/titanic-series-i-big-boat/"
+    "url": "https://cheryljohnson.art/works/titanic-series-i-big-boat/",
+    "image": "assets/catalog/cheryl-johnson-titanic-series-i-big-boat.jpg",
+    "alt": "Titanic Series I-Big Boat, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-045",
@@ -843,7 +936,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/wish.jpg",
-    "url": "https://cheryljohnson.art/works/wish/"
+    "url": "https://cheryljohnson.art/works/wish/",
+    "image": "assets/catalog/cheryl-johnson-wish.jpg",
+    "alt": "Wish, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-046",
@@ -861,7 +956,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/fabulous.jpg",
-    "url": "https://cheryljohnson.art/works/fabulous/"
+    "url": "https://cheryljohnson.art/works/fabulous/",
+    "image": "assets/catalog/cheryl-johnson-fabulous.jpg",
+    "alt": "Fabulous, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-047",
@@ -879,7 +976,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/looking-through.jpg",
-    "url": "https://cheryljohnson.art/works/looking-through/"
+    "url": "https://cheryljohnson.art/works/looking-through/",
+    "image": "assets/catalog/cheryl-johnson-looking-through.jpg",
+    "alt": "Looking Through, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-048",
@@ -897,7 +996,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/criss-cross.jpg",
-    "url": "https://cheryljohnson.art/works/criss-cross/"
+    "url": "https://cheryljohnson.art/works/criss-cross/",
+    "image": "assets/catalog/cheryl-johnson-criss-cross.jpg",
+    "alt": "Criss Cross, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-049",
@@ -915,7 +1016,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/in-love-with-franz-kline.jpg",
-    "url": "https://cheryljohnson.art/works/in-love-with-franz-kline/"
+    "url": "https://cheryljohnson.art/works/in-love-with-franz-kline/",
+    "image": "assets/catalog/cheryl-johnson-in-love-with-franz-kline.jpg",
+    "alt": "In Love with Franz Kline, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-050",
@@ -933,7 +1036,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/night-shade.jpg",
-    "url": "https://cheryljohnson.art/works/night-shade/"
+    "url": "https://cheryljohnson.art/works/night-shade/",
+    "image": "assets/catalog/cheryl-johnson-night-shade.jpg",
+    "alt": "Night Shade, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-051",
@@ -951,7 +1056,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/yellow-poppy-right.jpg",
-    "url": "https://cheryljohnson.art/works/yellow-poppy-right/"
+    "url": "https://cheryljohnson.art/works/yellow-poppy-right/",
+    "image": "assets/catalog/cheryl-johnson-yellow-poppy-right.jpg",
+    "alt": "YELLOW POPPY RIGHT, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-052",
@@ -969,7 +1076,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/blue-passion.jpg",
-    "url": "https://cheryljohnson.art/works/blue-passion/"
+    "url": "https://cheryljohnson.art/works/blue-passion/",
+    "image": "assets/catalog/cheryl-johnson-blue-passion.jpg",
+    "alt": "Blue Passion, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-053",
@@ -987,7 +1096,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/spanning-time-n-2019017.jpg",
-    "url": "https://cheryljohnson.art/works/spanning-time-n-2019017/"
+    "url": "https://cheryljohnson.art/works/spanning-time-n-2019017/",
+    "image": "assets/catalog/cheryl-johnson-spanning-time-n-2019017.jpg",
+    "alt": "Spanning Time N\u00b02019017, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-054",
@@ -1005,7 +1116,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/summer-song.jpg",
-    "url": "https://cheryljohnson.art/works/summer-song/"
+    "url": "https://cheryljohnson.art/works/summer-song/",
+    "image": "assets/catalog/cheryl-johnson-summer-song.jpg",
+    "alt": "Summer Song, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-055",
@@ -1023,7 +1136,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/deep-strata.jpg",
-    "url": "https://cheryljohnson.art/works/deep-strata/"
+    "url": "https://cheryljohnson.art/works/deep-strata/",
+    "image": "assets/catalog/cheryl-johnson-deep-strata.jpg",
+    "alt": "Deep Strata, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-056",
@@ -1041,7 +1156,9 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/layer-layer-blue-bird-38-w-x-28-h.jpg",
-    "url": "https://cheryljohnson.art/works/layer-layer-blue-bird-38-w-x-28-h/"
+    "url": "https://cheryljohnson.art/works/layer-layer-blue-bird-38-w-x-28-h/",
+    "image": "assets/catalog/cheryl-johnson-layer-layer-blue-bird-38-w.jpg",
+    "alt": "Layer Layer Blue Bird  38 W x 28 H, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   },
   {
     "accession_id": "CJ-PTG-2026-057",
@@ -1059,6 +1176,8 @@
     "edition_type": "Unique",
     "location": "Charlotte Studio",
     "img_src": "assets/magical.jpg",
-    "url": "https://cheryljohnson.art/works/magical/"
+    "url": "https://cheryljohnson.art/works/magical/",
+    "image": "assets/catalog/cheryl-johnson-magical.jpg",
+    "alt": "Magical, original in mixed media / fine art (confirm medium in studio notes) by Cheryl Johnson"
   }
 ]
