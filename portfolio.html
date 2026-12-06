@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Cheryl Johnson Fine Art</title>
+  <style>
+    body { margin:0; font-family: Georgia, serif; background:#ffffff; color:#1e1820; }
+    header { background:#422739; color:#f4eff2; padding:20px 36px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    nav a { color:#f4eff2; text-decoration:none; margin-left:20px; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; }
+    .lead { max-width:980px; margin:28px auto 12px; padding:0 24px; font-size:20px; line-height:1.55; color:#2b1b26; }
+    .grid { max-width:1180px; margin:24px auto 64px; padding:0 24px; display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:24px; }
+    .card { border:1px solid #e6e0e4; padding:16px; background:#fff; }
+    .card img { width:100%; height:240px; object-fit:contain; background:#f8f6f8; display:block; margin-bottom:12px; }
+    .actions { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:9px 14px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; border:1px solid #422739; }
+    .btn-primary { background:#422739; color:#fff; }
+    .btn-secondary { background:#fff; color:#422739; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>CHERYL JOHNSON FINE ART</strong></div>
+    <nav>
+      <a href="/#cat">Viewing Room</a>
+      <a href="/portfolio.html">Portfolio</a>
+      <a href="/#inquire">Inquire</a>
+    </nav>
+  </header>
+  <p class="lead">At the core of Cheryl Johnson's paintings is a palpable sense of joy she takes in transfiguring the world around her through tactile impasto and painting.</p>
+  <main class="grid" id="portfolio-grid"></main>
+  <script>
+    fetch("/artworks_2027.json").then(r => r.json()).then(items => {
+      const grid = document.getElementById("portfolio-grid");
+      const available = items.filter(x => x.available_for_sale === true);
+      grid.innerHTML = available.map(w => {
+        const mailInq = `mailto:cheri@cheryljohnsonartist.com?subject=${encodeURIComponent(w.inquire_subject)}`;
+        const mailPrt = `mailto:cheri@cheryljohnsonartist.com?subject=${encodeURIComponent(w.print_subject)}`;
+        return `<article class="card">
+          ${w.image ? `<img src="/${w.image}" alt="${w.title}" />` : ""}
+          <h3>${w.title}</h3>
+          <p><strong>Original:</strong> ${w.dimensions} | ${w.status_or_price}</p>
+          ${w.print_version_available ? `<p><strong>Print Option:</strong> ${w.print_dimensions_and_price}</p>` : ""}
+          <div class="actions">
+            <a class="btn btn-primary" href="${mailInq}">Inquire</a>
+            ${w.print_version_available ? `<a class="btn btn-secondary" href="${mailPrt}">Print</a>` : ""}
+          </div>
+        </article>`;
+      }).join("");
+    });
+  </script>
+</body>
+</html>
